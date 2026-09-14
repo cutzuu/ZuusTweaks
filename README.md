@@ -8,8 +8,9 @@ All features can be toggled and adjusted.
 - Droppable Ender Chests.
 - Insta-Kill Withers to prevent lag/griefing.
 - Unbreakable Anvils
+- Unbreakable Equipment and Armor
+- Block Enderman from picking up things
 - Limited Trees (Saplings don't drop)
-- Basic Anti-Lava Casting
 
 ## Server Spawn Features
 Various perks for the world center. Can be added for any world in config.
