@@ -71,8 +71,8 @@ public final class main extends JavaPlugin implements Listener
         public static boolean configUnbreakableAnvils;
         public static boolean configUnbreakableItems;
         public static boolean configFasterMinecarts;
+        public static boolean configStopEndermanPickup;
         public static boolean configLimitedTrees;
-        public static int configAntiLavaCastHeight;
         public static int configServerSpawnSize;
         public static boolean configBlockLiquidFlow;
         public static boolean configBlockManipulation;
@@ -94,8 +94,8 @@ public final class main extends JavaPlugin implements Listener
         Global.configUnbreakableAnvils = this.getConfig().getBoolean("UnbreakableAnvils");
         Global.configUnbreakableItems = this.getConfig().getBoolean("UnbreakableItems");
         Global.configFasterMinecarts = this.getConfig().getBoolean("FasterMinecart");
+        Global.configStopEndermanPickup = this.getConfig().getBoolean("StopEndermanPickups");
         Global.configLimitedTrees = this.getConfig().getBoolean("LimitedTrees");
-        Global.configAntiLavaCastHeight = this.getConfig().getInt("AntiLavaCasting");
         // server spawn stuff
         Global.configServerSpawnSize = this.getConfig().getInt("ServerSpawnSize");
         Global.configBlockLiquidFlow = this.getConfig().getBoolean("BlockLiquidFlow");

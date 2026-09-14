@@ -15,6 +15,9 @@ InstaKillWither: true
 
 UnbreakableAnvils: true
 
+# Enderman will no longer pick up things.
+StopEndermanPickups: true
+
 # Armor, Equipment, and Tools. Players and Mobs.
 UnbreakableItems: true
 

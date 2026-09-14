@@ -5,6 +5,7 @@ import io.papermc.paper.event.entity.EntityDamageItemEvent;
 import me.cutzuu.zuusTweaks.main;
 import org.bukkit.*;
 import org.bukkit.block.Block;
+import org.bukkit.entity.Enderman;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.EntityType;
 import org.bukkit.entity.Minecart;
@@ -13,6 +14,7 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockBreakEvent;
 import org.bukkit.event.block.BlockDropItemEvent;
 import org.bukkit.event.block.BlockFromToEvent;
+import org.bukkit.event.entity.EntityChangeBlockEvent;
 import org.bukkit.event.entity.EntitySpawnEvent;
 import org.bukkit.event.entity.ItemSpawnEvent;
 import org.bukkit.event.player.PlayerItemDamageEvent;
@@ -46,6 +48,12 @@ public class features implements Listener
             e.setDamageState(AnvilDamagedEvent.DamageState.FULL);
             e.setCancelled(true);
         }
+    }
+
+    @EventHandler
+    public void onEndermanPickup(EntityChangeBlockEvent e)
+    {
+        if (main.Global.configStopEndermanPickup && e.getEntity() instanceof Enderman) e.setCancelled(true);
     }
 
     // Unbreakable Items for Players
