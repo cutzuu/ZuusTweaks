@@ -3,14 +3,10 @@ package me.cutzuu.zuusTweaks.listeners;
 import me.cutzuu.zuusTweaks.main;
 import org.bukkit.Location;
 import org.bukkit.World;
-import org.bukkit.damage.DamageType;
-import org.bukkit.entity.Creature;
-import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.*;
 import org.bukkit.event.entity.EntityDamageEvent;
-import org.bukkit.event.entity.EntityExhaustionEvent;
 import org.bukkit.event.entity.EntityExplodeEvent;
 import org.bukkit.event.entity.EntityTargetEvent;
 import org.bukkit.event.hanging.HangingBreakEvent;
@@ -205,6 +201,7 @@ public class server_spawn_stuff implements Listener
         }
     }
 
+    /*
     @EventHandler
     public void blockHunger(EntityExhaustionEvent e)
     {
@@ -222,6 +219,7 @@ public class server_spawn_stuff implements Listener
             }
         }
     }
+    */
 
     @EventHandler
     public void blockMobTargeting(EntityTargetEvent e)
@@ -241,6 +239,7 @@ public class server_spawn_stuff implements Listener
         }
     }
 
+
     @EventHandler
     public void entityPain(EntityDamageEvent e)
     {
@@ -250,41 +249,7 @@ public class server_spawn_stuff implements Listener
         {
             if (location.getZ() > -cord && location.getZ() < cord)
             {
-                if (e.getDamageSource() == DamageType.PLAYER_ATTACK)
-                {
-                    if(e.getDamageSource().getCausingEntity() instanceof Player player && !player.hasPermission("zuustweaks.bypass"))
-                    {
-                        if (e.getEntity() instanceof Player && main.Global.configBlockPlayerDamage) cancelTheEvent(e);
-                        else if (e.getEntity() instanceof Creature)
-                        {
-                            if (e.getEntity().customName() != null && main.Global.configBlockHurtingNamedMobs) cancelTheEvent(e);
-                            else if (e.getEntity().customName() == null && main.Global.configBlockHurtingMobs) cancelTheEvent(e);
-                        }
-                    }
-                }
-                else
-                {
-                    if (e.getEntity() instanceof Player && main.Global.configBlockPlayerDamage) cancelTheEvent(e);
-                    else if (e.getEntity() instanceof Creature)
-                    {
-                        if (e.getEntity().customName() != null && main.Global.configBlockHurtingNamedMobs) cancelTheEvent(e);
-                        else if (e.getEntity().customName() == null && main.Global.configBlockHurtingMobs) cancelTheEvent(e);
-                    }
-                }
-            }
-        }
-    }
-
-    private static void cancelTheEvent(EntityDamageEvent e)
-    {
-        Location location = e.getEntity().getLocation();
-        World world = e.getEntity().getWorld();
-        if (main.Global.spawnWorldList.contains(world.getName()))
-        {
-            int cord = main.Global.configServerSpawnSize;
-            if (location.getX() > -cord && location.getX() < cord)
-            {
-                if (location.getZ() > -cord && location.getZ() < cord) e.setCancelled(true);
+                e.setCancelled(true);
             }
         }
     }

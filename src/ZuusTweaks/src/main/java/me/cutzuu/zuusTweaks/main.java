@@ -10,7 +10,6 @@ import org.bukkit.entity.*;
 import org.bukkit.event.Listener;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.scheduler.BukkitRunnable;
-import org.jetbrains.annotations.NotNull;
 
 import java.util.HashSet;
 import java.util.List;
@@ -43,9 +42,9 @@ public final class main extends JavaPlugin implements Listener
                         {
                             if (environment == World.Environment.NORMAL)
                             {
-                                if (p.getX() > -cord && p.getX() < cord)
+                                if (p.getLocation().getX() > -cord && p.getLocation().getX() < cord)
                                 {
-                                    if (p.getZ() > -cord && p.getZ() < cord)
+                                    if (p.getLocation().getZ() > -cord && p.getLocation().getZ() < cord)
                                     {
                                         if (p.getGameMode() != GameMode.SURVIVAL) p.setWalkSpeed(0.2F);
                                         else if (p.isDead()) p.setWalkSpeed(0.2F);
@@ -131,7 +130,7 @@ public final class main extends JavaPlugin implements Listener
     }
 
     @Override
-    public boolean onCommand(@NotNull CommandSender sender, @NotNull Command command, @NotNull String label, String[] args)
+    public boolean onCommand(CommandSender sender, Command command, String label, String[] args)
     {
         if (args.length == 0)
         {
