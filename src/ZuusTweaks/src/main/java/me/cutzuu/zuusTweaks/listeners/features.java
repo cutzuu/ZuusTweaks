@@ -13,7 +13,6 @@ import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockBreakEvent;
 import org.bukkit.event.block.BlockDropItemEvent;
-import org.bukkit.event.block.BlockFromToEvent;
 import org.bukkit.event.entity.EntityChangeBlockEvent;
 import org.bukkit.event.entity.EntitySpawnEvent;
 import org.bukkit.event.entity.ItemSpawnEvent;
@@ -24,6 +23,7 @@ import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
 import java.util.List;
+import java.util.Random;
 
 public class features implements Listener
 {
@@ -43,10 +43,11 @@ public class features implements Listener
     @EventHandler
     public void godAnvil(AnvilDamagedEvent e)
     {
-        if (main.Global.configUnbreakableAnvils)
+        if (main.Global.configStrongerAnvils)
         {
-            e.setDamageState(AnvilDamagedEvent.DamageState.FULL);
-            e.setCancelled(true);
+            Random random = new Random();
+            int a = random.nextInt(1,4);
+            if (a == 2) e.setCancelled(true);
         }
     }
 
@@ -56,18 +57,28 @@ public class features implements Listener
         if (main.Global.configStopEndermanPickup && e.getEntity() instanceof Enderman) e.setCancelled(true);
     }
 
-    // Unbreakable Items for Players
+    // 33% Durability for Players
     @EventHandler
-    public void godItem1(PlayerItemDamageEvent e)
+    public void item1(PlayerItemDamageEvent e)
     {
-        if (main.Global.configUnbreakableItems) e.setCancelled(true);
+        if (main.Global.configStrongerItems)
+        {
+            Random random = new Random();
+            int a = random.nextInt(1,4);
+            if (a == 2) e.setCancelled(true);
+        }
     }
 
     // Unbreakable Items for Creatures
     @EventHandler
-    public void godItem2(EntityDamageItemEvent e)
+    public void item2(EntityDamageItemEvent e)
     {
-        if (main.Global.configUnbreakableItems) e.setCancelled(true);
+        if (main.Global.configStrongerItems)
+        {
+            Random random = new Random();
+            int a = random.nextInt(1,4);
+            if (a == 2) e.setCancelled(true);
+        }
     }
 
     // Limited Trees - Destroys any saplings dropped.

@@ -1,8 +1,8 @@
 name: ZuusTweaks
-version: '1.0.0'
+version: '1.0.1'
 
 main: me.cutzuu.zuusTweaks.main
-api-version: '26.2'
+api-version: '26.3'
 
 permissions:
   zuustweaks.bypass:

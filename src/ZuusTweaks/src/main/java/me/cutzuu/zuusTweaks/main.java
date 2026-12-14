@@ -68,8 +68,8 @@ public final class main extends JavaPlugin implements Listener
     {
         public static boolean configDropEnderChest;
         public static boolean configInstaKillWither;
-        public static boolean configUnbreakableAnvils;
-        public static boolean configUnbreakableItems;
+        public static boolean configStrongerAnvils;
+        public static boolean configStrongerItems;
         public static boolean configFasterMinecarts;
         public static boolean configStopEndermanPickup;
         public static boolean configLimitedTrees;
@@ -91,8 +91,8 @@ public final class main extends JavaPlugin implements Listener
     {
         Global.configDropEnderChest = this.getConfig().getBoolean("DroppableEnderChest");
         Global.configInstaKillWither = this.getConfig().getBoolean("InstaKillWither");
-        Global.configUnbreakableAnvils = this.getConfig().getBoolean("UnbreakableAnvils");
-        Global.configUnbreakableItems = this.getConfig().getBoolean("UnbreakableItems");
+        Global.configStrongerAnvils = this.getConfig().getBoolean("StrongerAnvils");
+        Global.configStrongerItems = this.getConfig().getBoolean("StrongerItems");
         Global.configFasterMinecarts = this.getConfig().getBoolean("FasterMinecart");
         Global.configStopEndermanPickup = this.getConfig().getBoolean("StopEndermanPickups");
         Global.configLimitedTrees = this.getConfig().getBoolean("LimitedTrees");

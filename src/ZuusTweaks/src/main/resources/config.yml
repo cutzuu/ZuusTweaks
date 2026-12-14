@@ -1,9 +1,9 @@
 #-----------------------------------------------#
 #                   ZuusTweaks
 #
-#                    MikeBloc
+#                    Cutzuu
 #-----------------------------------------------#
-# https://github.com/mikebloc/
+# https://github.com/cutzuu/
 
 
 #-----------------------------------------------#
@@ -13,13 +13,14 @@ DroppableEnderChest: true
 
 InstaKillWither: true
 
-UnbreakableAnvils: true
+# 33% Chance for Anvil to take use.
+StrongerAnvils: true
 
 # Enderman will no longer pick up things.
 StopEndermanPickups: true
 
-# Armor, Equipment, and Tools. Players and Mobs.
-UnbreakableItems: true
+# 33% Chance for Damage. Armor, Equipment, and Tools. Players and Mobs.
+StrongerItems: true
 
 # Minecarts are slightly faster.
 FasterMinecart: true
