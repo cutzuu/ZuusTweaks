@@ -13,13 +13,13 @@ DroppableEnderChest: true
 
 InstaKillWither: true
 
-# 33% Chance for Anvil to take use.
+# 3x Stronger Anvils
 StrongerAnvils: true
 
 # Enderman will no longer pick up things.
 StopEndermanPickups: true
 
-# 33% Chance for Damage. Armor, Equipment, and Tools. Players and Mobs.
+# 3x Stronger Armor, Equipment, and Tools. Players and Mobs.
 StrongerItems: true
 
 # Minecarts are slightly faster.
