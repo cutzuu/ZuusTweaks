@@ -7,8 +7,8 @@
 All features can be toggled and adjusted.
 - Droppable Ender Chests.
 - Insta-Kill Withers to prevent lag/griefing.
-- Unbreakable Anvils
-- Unbreakable Equipment and Armor
+- Stronger Anvils (33% chance to take use)
+- Stronger Equipment and Armor (33% chance to take use)
 - Block Enderman from picking up things
 - Limited Trees (Saplings don't drop)
 
@@ -32,5 +32,3 @@ Various perks for the world center. Can be added for any world in config.
 
 ## Contributing
 Check [here](https://github.com/mikebloc/.github/blob/main/documentation/contributing.md) for details.
-
-[All rights reserved. Mike Bloc](https://github.com/mikebloc/.github/tree/main/documentation/legal.md)
