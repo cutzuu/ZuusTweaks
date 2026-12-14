@@ -1,6 +1,5 @@
 # ZuusTweaks
-- Personal plugin for any servers I make. Various QOL features and Server Spawn stuff.
-- I don't view this plugin worthy enough to added around Bukkit and Modrinth.
+Various QOL tweaks to survival Minecraft that I personally use.
 
 
 ## Features
@@ -10,7 +9,10 @@ All features can be toggled and adjusted.
 - Stronger Anvils (33% chance to take use)
 - Stronger Equipment and Armor (33% chance to take use)
 - Block Enderman from picking up things
-- Limited Trees (Saplings don't drop)
+
+## Game Twists
+Set to False by default, these are minor changes that make big impacts.
+- No Sapling Drops (Make trees a hot commodity) 
 
 ## Server Spawn Features
 Various perks for the world center. Can be added for any world in config.
@@ -22,13 +24,6 @@ Various perks for the world center. Can be added for any world in config.
 - No Player Hunger
 - No Harm to Mobs/Named Mobs
 - No Monster Agro
-
-## To-Do
-- Can rotate item frames
-- Can stomp on crops
-- Probably other things but don't know.
-- Can pop items out of item frames.
-- Chests in "Spawn" cant open if BlockManipulation is toggled on.
 
 ## Contributing
 Check [here](https://github.com/mikebloc/.github/blob/main/documentation/contributing.md) for details.
