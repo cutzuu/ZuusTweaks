@@ -6,8 +6,8 @@ Various QOL tweaks to survival Minecraft that I personally use.
 All features can be toggled and adjusted.
 - Droppable Ender Chests.
 - Insta-Kill Withers to prevent lag/griefing.
-- Stronger Anvils (33% chance to take use)
-- Stronger Equipment and Armor (33% chance to take use)
+- 3x Stronger Anvils
+- 3x Stronger Equipment and Armor
 - Block Enderman from picking up things
 
 ## Game Twists
