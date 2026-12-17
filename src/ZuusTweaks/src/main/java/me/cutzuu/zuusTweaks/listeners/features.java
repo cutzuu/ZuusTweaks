@@ -46,7 +46,7 @@ public class features implements Listener
         if (main.Global.configStrongerAnvils)
         {
             Random random = new Random();
-            int a = random.nextInt(1,4);
+            int a = random.nextInt(1,6);
             if (a == 2) e.setCancelled(true);
         }
     }
@@ -64,7 +64,7 @@ public class features implements Listener
         if (main.Global.configStrongerItems)
         {
             Random random = new Random();
-            int a = random.nextInt(1,4);
+            int a = random.nextInt(1,6);
             if (a == 2) e.setCancelled(true);
         }
     }
@@ -76,7 +76,7 @@ public class features implements Listener
         if (main.Global.configStrongerItems)
         {
             Random random = new Random();
-            int a = random.nextInt(1,4);
+            int a = random.nextInt(1,6);
             if (a == 2) e.setCancelled(true);
         }
     }
