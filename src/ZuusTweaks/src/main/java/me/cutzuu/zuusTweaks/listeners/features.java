@@ -5,7 +5,6 @@ import io.papermc.paper.event.entity.EntityDamageItemEvent;
 import me.cutzuu.zuusTweaks.main;
 import org.bukkit.*;
 import org.bukkit.block.Block;
-import org.bukkit.entity.Enderman;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.EntityType;
 import org.bukkit.entity.Minecart;
@@ -39,44 +38,44 @@ public class features implements Listener
         if (main.Global.configFasterMinecarts && e.getVehicle() instanceof Minecart cart) cart.setMaxSpeed(1.0);
     }
 
-    // Unbreakable Anvil - Auto Repair
+    @EventHandler
+    public void onEndermanPickup(EntityChangeBlockEvent e)
+    {
+        if (main.Global.configStopEndermanPickup && e.getEntity().getType() == EntityType.ENDERMAN) e.setCancelled(true);
+    }
+
+    // Stronger Anvils - 20%
     @EventHandler
     public void godAnvil(AnvilDamagedEvent e)
     {
         if (main.Global.configStrongerAnvils)
         {
             Random random = new Random();
-            int a = random.nextInt(1,4);
+            int a = random.nextInt(1,6);
             if (a != 2) e.setCancelled(true);
         }
     }
 
-    @EventHandler
-    public void onEndermanPickup(EntityChangeBlockEvent e)
-    {
-        if (main.Global.configStopEndermanPickup && e.getEntity() instanceof Enderman) e.setCancelled(true);
-    }
-
-    // 33% Durability for Players
+    // Stronger Items - 20%
     @EventHandler
     public void item1(PlayerItemDamageEvent e)
     {
         if (main.Global.configStrongerItems)
         {
             Random random = new Random();
-            int a = random.nextInt(1,4);
+            int a = random.nextInt(1,6);
             if (a != 2) e.setCancelled(true);
         }
     }
 
-    // Unbreakable Items for Creatures
+    // Stronger Items - 20%
     @EventHandler
     public void item2(EntityDamageItemEvent e)
     {
         if (main.Global.configStrongerItems)
         {
             Random random = new Random();
-            int a = random.nextInt(1,4);
+            int a = random.nextInt(1,6);
             if (a != 2) e.setCancelled(true);
         }
     }
@@ -85,10 +84,7 @@ public class features implements Listener
     @EventHandler
     public void onItemSpawn(ItemSpawnEvent e)
     {
-        if (main.Global.configLimitedTrees)
-        {
-            if (saplings.contains(e.getEntity().getItemStack().getType())) e.getEntity().remove();
-        }
+        if (main.Global.configLimitedTrees && saplings.contains(e.getEntity().getItemStack().getType())) e.getEntity().remove();
     }
 
     public static List<Material> saplings = List.of(
