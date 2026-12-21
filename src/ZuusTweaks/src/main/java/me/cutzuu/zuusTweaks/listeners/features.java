@@ -44,38 +44,38 @@ public class features implements Listener
         if (main.Global.configStopEndermanPickup && e.getEntity().getType() == EntityType.ENDERMAN) e.setCancelled(true);
     }
 
-    // Stronger Anvils - 20%
+    // Stronger Anvils - 10%
     @EventHandler
     public void godAnvil(AnvilDamagedEvent e)
     {
         if (main.Global.configStrongerAnvils)
         {
             Random random = new Random();
-            int a = random.nextInt(1,6);
+            int a = random.nextInt(1,11);
             if (a != 2) e.setCancelled(true);
         }
     }
 
-    // Stronger Items - 20%
+    // Stronger Items - 10%
     @EventHandler
     public void item1(PlayerItemDamageEvent e)
     {
         if (main.Global.configStrongerItems)
         {
             Random random = new Random();
-            int a = random.nextInt(1,6);
+            int a = random.nextInt(1,11);
             if (a != 2) e.setCancelled(true);
         }
     }
 
-    // Stronger Items - 20%
+    // Stronger Items - 10%
     @EventHandler
     public void item2(EntityDamageItemEvent e)
     {
         if (main.Global.configStrongerItems)
         {
             Random random = new Random();
-            int a = random.nextInt(1,6);
+            int a = random.nextInt(1,11);
             if (a != 2) e.setCancelled(true);
         }
     }
