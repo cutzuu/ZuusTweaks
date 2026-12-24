@@ -25,5 +25,4 @@ Various perks for the world center. Can be added for any world in config.
 - No Harm to Mobs/Named Mobs
 - No Monster Agro
 
-## Contributing
-Check [here](https://github.com/mikebloc/.github/blob/main/documentation/contributing.md) for details.
+[All rights reserved. Cutzuu](https://github.com/cutzuu/.github/blob/main/documentation/license.md)
